@@ -1,0 +1,459 @@
+@media (max-width: 1050px) {
+
+    .nav-menu {
+        position: fixed;
+        top: 82px;
+        right: -100%;
+        width: min(340px, 90%);
+        height: calc(100vh - 82px);
+        padding: 35px;
+        background: #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+        box-shadow: -10px 20px 40px rgba(0, 0, 0, 0.12);
+        transition: 0.35s;
+    }
+
+    .nav-menu.active {
+        right: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .header-call-button {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        width: min(100% - 28px, 1180px);
+    }
+
+    .top-bar-content {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .top-bar-content p:last-child {
+        display: none;
+    }
+
+    .logo-text strong {
+        font-size: 17px;
+    }
+
+    .header-call-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 680px;
+        background:
+            linear-gradient(
+                rgba(3, 10, 15, 0.84),
+                rgba(3, 10, 15, 0.9)
+            ),
+            url("../assets/images/hero/hero-technician.jpg")
+            center / cover no-repeat;
+    }
+
+    .hero-text {
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .hero-features,
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .logo img {
+        width: 48px;
+        height: 48px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .button {
+        width: 100%;
+    }
+
+    .floating-buttons {
+        right: 12px;
+        bottom: 15px;
+    }
+
+    .floating-button {
+        width: 62px;
+        min-height: 60px;
+    }
+
+    .floating-button span {
+        font-size: 9px;
+    }
+}
+
+/* Services */
+
+@media(max-width:1100px){
+
+.services-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:700px){
+
+.services-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.section-heading h2{
+
+font-size:34px;
+
+}
+
+.service-card{
+
+padding:25px;
+
+}
+
+}
+
+/* Why Choose Us & Brands */
+
+@media (max-width: 1000px) {
+
+    .why-brands-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .why-brands-section {
+        padding: 65px 0;
+    }
+
+    .why-choose-box,
+    .brands-box {
+        padding: 26px 20px;
+        border-radius: 18px;
+    }
+
+    .small-heading h2 {
+        font-size: 28px;
+    }
+
+    .why-features {
+        grid-template-columns: 1fr;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+
+    .brands-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .brand-card {
+        min-height: 70px;
+        padding: 10px;
+    }
+}
+
+/* How It Works */
+
+@media (max-width: 1100px) {
+
+    .process-grid {
+        grid-template-columns: repeat(3, 1fr);
+        align-items: stretch;
+        gap: 35px 22px;
+    }
+
+    .process-arrow {
+        display: none;
+    }
+
+    .statistics-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .statistic-card {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+    }
+}
+
+@media (max-width: 750px) {
+
+    .process-section {
+        padding: 70px 0;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 16px;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .statistic-card {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .process-card {
+        min-height: auto;
+    }
+
+    .statistics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .statistic-card {
+        justify-content: center;
+        text-align: left;
+    }
+}
+
+/* Gallery and Testimonials */
+
+@media (max-width: 950px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-large {
+        grid-row: span 1;
+    }
+
+    .gallery-wide {
+        grid-column: span 1;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .testimonial-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 280px;
+    }
+
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card:last-child {
+        grid-column: auto;
+    }
+
+    .review-summary {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .review-summary .button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 430px) {
+
+    .gallery-grid {
+        grid-auto-rows: 240px;
+    }
+
+    .testimonial-card {
+        padding: 23px 20px;
+    }
+
+    .review-score > strong {
+        font-size: 36px;
+    }
+}
+
+/* FAQ and Booking */
+
+@media (max-width: 950px) {
+
+    .faq-layout,
+    .booking-layout {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .faq-intro {
+        max-width: 700px;
+    }
+
+    .booking-content {
+        max-width: 700px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .faq-intro h2,
+    .booking-content h2 {
+        font-size: 34px;
+    }
+
+    .form-row,
+    .booking-benefits {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-form-card {
+        padding: 27px 20px;
+        border-radius: 17px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .faq-question {
+        padding: 18px 16px;
+        font-size: 14px;
+    }
+
+    .faq-answer p {
+        padding: 0 16px 18px;
+    }
+
+    .faq-contact-box {
+        align-items: flex-start;
+    }
+}
+
+/* Contact, CTA and Footer */
+
+@media (max-width: 1000px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .map-card,
+    .map-card iframe {
+        min-height: 480px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .final-cta-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .final-cta-buttons {
+        width: 100%;
+    }
+
+    .final-cta-buttons .button {
+        flex: 1;
+    }
+
+    .footer-bottom-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .contact-info-card {
+        padding: 27px 20px;
+    }
+
+    .map-card,
+    .map-card iframe {
+        min-height: 400px;
+    }
+
+    .map-address-box {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .final-cta-buttons {
+        flex-direction: column;
+    }
+
+    .final-cta-buttons .button {
+        width: 100%;
+    }
+
+    .back-to-top {
+        right: 20px;
+        bottom: 165px;
+    }
+}
